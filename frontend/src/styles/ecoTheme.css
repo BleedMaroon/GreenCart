@@ -1,0 +1,39 @@
+body {
+    background-color: #e0f7fa; /* Light cyan background for a fresh look */
+    color: #004d40; /* Dark teal text for readability */
+    font-family: 'Arial', sans-serif;
+}
+
+h1, h2, h3 {
+    color: #00796b; /* Teal for headings */
+}
+
+button {
+    background-color: #4caf50; /* Green button for eco-friendly theme */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #388e3c; /* Darker green on hover */
+}
+
+.card {
+    background-color: #ffffff; /* White background for cards */
+    border: 1px solid #b2dfdb; /* Light teal border */
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.chart-container {
+    background-color: #f1f8e9; /* Light green background for charts */
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+}
